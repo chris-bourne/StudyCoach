@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SoloStudy Ledger</title>
+  <meta name="description" content="A solo dev study tracker mixing personal analytics, prompts, and a playful wallet." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Solo project • July 2022</div>
+    <h1>SoloStudy Ledger</h1>
+    <p>Every logged block, curiosity nudge, and wallet credit lives here.</p>
+  </header>
+
+  <main class="grid">
+    <section class="card" id="ledger">
+      <h2>Learning Ledger</h2>
+      <p>Rows describe themes, tags, and feelings so the coach remembers context.</p>
+      <ul class="ledger-list" aria-live="polite"></ul>
+    </section>
+
+    <section class="card" id="wallet">
+      <h2>Study Wallet</h2>
+      <p>Mint focus credits for every streak, spend them on fun utilities and reward scripts.</p>
+      <div class="wallet">
+        <strong class="wallet__amount">0</strong>
+        <small>credits available</small>
+      </div>
+      <button type="button" id="wallet-reward">Redeem reward</button>
+    </section>
+
+    <section class="card" id="coach">
+      <h2>Coach Console</h2>
+      <p>A conversational summary of wins, misses, and gentle next steps.</p>
+      <div class="coach__notice" aria-live="assertive"></div>
+    </section>
+
+    <section class="card" id="signals">
+      <h2>Signal Alerts</h2>
+      <p>Web2-style notifications about slackened routine or new milestones.</p>
+      <ul class="signal-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built solo. Documents both web2 habits and a sprinkle of web3 accountability.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
