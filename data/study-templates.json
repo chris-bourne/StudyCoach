@@ -1,0 +1,25 @@
+{
+  "templates": [
+    {
+      "name": "Async Learning Sprint",
+      "description": "Focus on one complex idea, then reinforce with a short teaching note.",
+      "tag": "deep work",
+      "duration": "90m",
+      "reward": "Mint 4 credits"
+    },
+    {
+      "name": "Playground Tinker",
+      "description": "Build a tiny experiment, note what failed, and log the new pattern.",
+      "tag": "experiment",
+      "duration": "45m",
+      "reward": "Mint 1 credit"
+    },
+    {
+      "name": "Community Flash",
+      "description": "Share a peek at the day’s insights on a micro-blogging thread or forum.",
+      "tag": "community",
+      "duration": "30m",
+      "reward": "No credits"
+    }
+  ]
+}
