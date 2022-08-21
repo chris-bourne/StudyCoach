@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.env
+.idea/
+dist/
+coverage/
+cache/
+reports/
+AGENTS.md
